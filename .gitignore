@@ -1,0 +1,8 @@
+node_modules/
+dist/
+downloads/
+*.html
+*.log
+metadata.json
+failed_items.json
+.DS_Store

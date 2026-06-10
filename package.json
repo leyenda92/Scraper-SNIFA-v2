@@ -1,0 +1,27 @@
+{
+  "name": "snifa-scraper",
+  "version": "1.0.0",
+  "description": "TypeScript web scraper for SMA SNIFA Sancionatorios",
+  "main": "dist/scraper.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/scraper.ts",
+    "test-scrape": "ts-node src/scraper.ts --limit 5"
+  },
+  "keywords": [
+    "scraper",
+    "typescript",
+    "snifa",
+    "sma"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
